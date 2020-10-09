@@ -1,18 +1,19 @@
 # Identification of assets
-## Physical assets
+**Physical assets**
 - server
 - database
 
-## Human assets
+**Human assets**
 - user
 - administrator
 
-## Logical assets
+**Logical assets**
 - user data (email, username, password, purchase history)
 - CAFF and comment database
 - system data (log files)
 
-[[RequirementsDocs/dataflow_map.png]]
+## The dataflow map
+![[Dataflow map]](./dataflow_map.png)
 
 # Threat model
 
