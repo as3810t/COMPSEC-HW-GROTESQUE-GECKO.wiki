@@ -2,7 +2,7 @@
 
 The system communicates with two different types of external interactors: the users and the administrators. Moreover, the system must be able to store the data of users and the data of CAFFs.
 
-[[system_context.png]]
+[[RequirementsDocs/system_context.png]]
 
 ## Security Requirements
 
