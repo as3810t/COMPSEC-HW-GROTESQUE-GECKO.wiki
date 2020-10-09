@@ -13,7 +13,7 @@
 - system data (log files)
 
 ## The dataflow map
-![[Dataflow map]](./dataflow_map.png)
+[[/RequirementsDocs/dataflow_map.png]]
 
 # Threat model
 
