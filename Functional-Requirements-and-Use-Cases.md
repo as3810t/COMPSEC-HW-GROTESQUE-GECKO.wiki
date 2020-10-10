@@ -7,7 +7,7 @@
 | **FU1** | *Users* must be able to register to the service |
 | **FU1.1** | *Users* must be able to register to the service with a valid email, globally unique username, and a password. |
 | **FU2** | *Users* must be able to login to the service | 
-| **FU2.1** | *Users* must be able to login to the service with a valid email and the matching password |
+| **FU2.1** | *Users* must be able to login to the service with a valid email or username and the matching password |
 | **FU3** | *Users* must be able to modify their profile |
 | **FU3.1** | *Users* must be able to modify their username |
 | **FU3.2** | *Users* must be able to modify their email |
@@ -47,7 +47,7 @@
 
 | ID | Requrirement |
 |----|--------------|
-| **FCo1** | *Users* must be able to *comment* *CAFF*s |
+| **FCo1** | *Users* must be able to *comment* on *CAFF*s |
 | **FCo1.1** | *Users* must be able to edit their *comment*s |
 | **FCo1.2** | *Users* must be able to delete their *comment*s |
 | **FCo1.3** | *Users* must not be able to edit other *user*s' *comment*s |
