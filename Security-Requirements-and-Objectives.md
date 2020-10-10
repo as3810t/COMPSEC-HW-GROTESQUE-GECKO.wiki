@@ -1,6 +1,6 @@
 ## System Context
 
-The system communicates with two different types of external interactors: the users and the administrators. Moreover, the system must be able to store the data of users and the data of CAFFs.
+The system communicates with two different types of external interactors: the users and the administrators. Moreover, the system must be able to store the data of users (name, email, password) and the data of CAFFs (title, tags, comments).
 
 [[RequirementsDocs/system_context.png]]
 
