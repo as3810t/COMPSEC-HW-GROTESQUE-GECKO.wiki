@@ -30,7 +30,7 @@ The system communicates with two different types of external interactors: the us
 | **SI3** | *Users* must only be able to delete the *comment* they posted |
 | **SI3.1** | *Administrators* must be able to delete any *comment* |
 | **SI3.2** | *Users* must be able to view that which *user* or *administrator* deleted the *comment* and when |
-| **SI4** | *Users* must only be able to edit their own personal data (mail) |
+| **SI4** | *Users* must only be able to edit their own personal data (email) |
 | **SI4.1** | *Administrators* must be able to edit the personal data (email) of every *user* |
 | **SI5** | Only *Administrators* must be able to delete *user*s |
 | **SI6** | *Users* must only be able to view the purchases they made earlier |
