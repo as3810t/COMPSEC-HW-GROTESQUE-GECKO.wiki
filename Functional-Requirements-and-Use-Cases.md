@@ -8,6 +8,7 @@
 | **FU1.1** | *Users* must be able to register to the service with a valid email, globally unique username, and a password. |
 | **FU2** | *Users* must be able to login to the service | 
 | **FU2.1** | *Users* must be able to login to the service with a valid email or username and the matching password |
+| **FU2.1** | *Users* must be able to reset their password with their email address |
 | **FU3** | *Users* must be able to modify their profile |
 | **FU3.1** | *Users* must be able to modify their username |
 | **FU3.2** | *Users* must be able to modify their email |
@@ -15,9 +16,8 @@
 | **FU4** | *Administrators* must be able to list all *users* of the service |
 | **FU4.1** | *Administrators* must be able to view the profile of any *user* |
 | **FU4.2** | *Administrators* must be able to modify the profile of any *user* |
-| **FU4.2.1** | *Administrators* must be able to modify username of any *user* |
-| **FU4.2.2** | *Administrators* must be able to modify email of any *user* |
-| **FU4.2.3** | *Administrators* must be able to modify password of any *user* |
+| **FU4.2.1** | *Administrators* must be able to modify the username of any *user* |
+| **FU4.2.2** | *Administrators* must be able to reset the password of any *user* with their email address |
 | **FU4.3** | *Administrators* must be able to delete any *user* |
 
 ### CAFF 
