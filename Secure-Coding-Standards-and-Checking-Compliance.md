@@ -48,7 +48,7 @@ We decided to use an automatic tool to evaluate our compliance to the secure cod
 
 ## IDE Integration
 
-To check the secure coding standards during development, directly in the IDE, we plan to use [SonarLint](https://www.sonarlint.org/), that integrates with SonarCloud, and displays the notifications errors by integrating with the IDE's error and warning system.
+To check the secure coding standards during development, directly in the IDE, we plan to use [SonarLint](https://www.sonarlint.org/), that integrates with SonarCloud, and displays the notifications errors by integrating with the IDE's error and warning reporting system.
 
 SonarLint supports numerous IDE's, which will be sufficient for our development purposes:
 - VSCode: *Server side, Native component*
