@@ -20,3 +20,4 @@ During the testing phase, the software component is ready to be released (and ta
 During the testing phase, the software is ready to be released (and submitted as a homework) if:
 
 - All of its components pass the quality gate of the testing phase
+- The software passes the Final Security Review performed by the development team.
