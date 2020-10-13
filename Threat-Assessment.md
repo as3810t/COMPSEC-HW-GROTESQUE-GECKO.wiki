@@ -45,7 +45,12 @@ The following table contains the identified threats and possible vulnerabilities
 | Editing the CAFF files name of other users/administrator |  | X | X |
 | Editing the CAFF files tag |  |  | X |
 | Editing the CAFF files tag of other users/administrator |  | X | X |
-| Modification of an other users/administrators data |  | X | X |
+| Editing the username |  |  | X |
+| Editing the username of an other user/administrator  |  | X | X |
+| Editing the email | X |  | X |
+| Editing the email of an other user/administrator  | X | X | X |
+| Editing the password | X |  | X |
+| Editing the password of an other user/administrator  | X | X | X |
 | **Repudiation** |
 | Deletion of log or log-snippet | X | X | X |
 | **Information disclosure** |
