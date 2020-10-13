@@ -1,9 +1,20 @@
-- [[Home]]
-- [[Requirements]]
-    - [[Functional Requirements and Use Cases]]
-    - [[Security Requirements and Objectives]]
-    - [[Threat Assessment]]
-- [[Design]]
-    - [[Required Security Functionalities]]
-    - [[Structural Model of the System]]
-    - [[Behavioral Model of the System]]
+**[[Home]]**
+
+**[[Requirements]]**
+
+- [[Functional Requirements and Use Cases]]
+- [[Security Requirements and Objectives]]
+- [[Threat Assessment]]
+- [[Quality Gates]]
+
+**[[Design]]**
+
+- [[Required Security Functionalities]]
+- [[Structural Model of the System]]
+- [[Behavioral Model of the System]]
+
+**[[Implementation]]**
+
+- [[Secure Coding Standards and Checking Compliance]]
+- [[Static Analysis]]
+- [[Enforcing Code Quality and Security]]
