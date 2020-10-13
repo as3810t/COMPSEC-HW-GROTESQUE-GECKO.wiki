@@ -1,4 +1,4 @@
-To enforce code quality and security rules defined in [[Quality Gates]], we plan to use the functionality provided by GitHub.
+To enforce code quality and security rules defined in [[Quality Gate]], we plan to use the functionality provided by GitHub.
 
 ## CI/CD
 
