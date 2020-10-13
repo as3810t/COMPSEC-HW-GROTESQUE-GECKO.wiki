@@ -25,3 +25,35 @@ The standard contains rules for both language and API usage, and its goal
 
 > is to develop safe, reliable, and secure systems, for example by eliminating undefined behaviors that can lead to undefined program behaviors and exploitable vulnerabilities. [[source](https://wiki.sei.cmu.edu/confluence/display/android/Introduction)]
 
+## Checking Compliance to Secure Coding Standards
+
+We decided to use an automatic tool to evaluate our compliance to the secure coding standards. The tool of our choice is [SonarCloud](https://sonarcloud.io), which provides an automatic way to check numerous rules of the secure coding standards we use. Moreover, SonarCould implements additional security best practices that can be useful. SonarCloud's main features of interest are:
+
+- Server side ([source](https://www.sonarsource.com/java/))
+  - Support for the language Java
+  - Support for Spring and Hibernate
+  - Integration with build tools
+  - Security oriented checks ([see](https://docs.sonarqube.org/latest/user-guide/security-rules/))
+  - Support for OWASP, SANS, CWE, Misra, CERT standards
+  - The analysis is [CWE Compatible](https://cwe.mitre.org/compatible/)
+- Native component ([source](https://www.sonarsource.com/c/))
+  - Support for the language C
+  - Checking memory usage (memory leak, null pointer dereference, ...)
+  - Support for SANS, CWE, Misra, CERT standards
+  - The analysis is [CWE Compatible](https://cwe.mitre.org/compatible/)
+- Client side ([source](https://www.sonarsource.com/kotlin/))
+  - Support for the language Java
+  - Support for the language Kotlin
+  - Support for OWASP, SANS, CWE, Misra, CERT standards
+
+## IDE Integration
+
+To check the secure coding standards during development, directly in the IDE, we plan to use [SonarLint](https://www.sonarlint.org/), that integrates with SonarCloud, and displays the notifications errors by integrating to the IDE's error and warning system.
+
+SonarLint supports numerous IDE's, which will be sufficient for our development purposes:
+- VSCode: *Server side, Native component*
+- IntelliJ products:
+  - IntelliJ: *Server side*
+  - CLion: *Native component*
+  - Android Studio: *Client side*
+- Eclipse: *Server side*
