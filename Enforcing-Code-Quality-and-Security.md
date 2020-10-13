@@ -1,4 +1,4 @@
-To enforce code quality and security rules defined in [[Quality Gate]], we plan to use the functionality provided by GitHub.
+To enforce code quality and security rules defined in [[Quality Gates]], we plan to use the functionality provided by GitHub.
 
 ## CI/CD
 
@@ -12,7 +12,7 @@ SonarCloud integrates with GitHub ([see](https://github.com/apps/sonarcloud)) in
 
 ## Brahch protection rules
 
-The master branch can only contain code that passes the [[Quality Gate]]. To enforce this rule, we will use GitHub's [branch protection rules](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/configuring-protected-branches) in the following manner:
+The master branch can only contain code that passes the [[Quality Gates]]. To enforce this rule, we will use GitHub's [branch protection rules](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/configuring-protected-branches) in the following manner:
 
 Code can only be merged to the master branch, if:
 - The SonarCloud status check passes
