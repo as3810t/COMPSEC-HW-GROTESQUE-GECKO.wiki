@@ -53,4 +53,4 @@
 | **FCo1.4** | *Users* must not be able to delete other *user*s' *comment*s |
 | **FCo2** | *Administrators* must be able to *comment* on *CAFF*s |
 | **FCo2.1** | *Administrators* must be able to edit any *comment* |
-| **FCo2.2** | *Administrators* must be able to delete any *comment*s |
+| **FCo2.2** | *Administrators* must be able to delete any *comment* |
