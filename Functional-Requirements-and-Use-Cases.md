@@ -20,6 +20,10 @@
 | **FU5.2** | *Administrators* must be able to reset the password of any *user* with their email address |
 | **FU5.3** | *Administrators* must be able to delete any *user* |
 
+[[RequirementsDocs/use case/Administrator-user management.png]]
+
+[[RequirementsDocs/use case/Users - user management.png]]
+
 ### CAFF 
 
 | ID | Requrirement |
@@ -42,6 +46,12 @@
 | **FCa3.2.3** | *Administrators* must be able to delete any *CAFF* |
 | **FCa4** | *Users* and *Administrators* must be able to download a *CAFF* |
 
+[[RequirementsDocs/use case/Administrator - caff.png]]
+
+[[RequirementsDocs/use case/The owner of the CAFF - caff.png]]
+
+[[RequirementsDocs/use case/User - caff.png]]
+
 ### Comments
 
 | ID | Requrirement |
@@ -54,3 +64,7 @@
 | **FCo2** | *Administrators* must be able to *comment* on *CAFF*s |
 | **FCo2.1** | *Administrators* must be able to edit any *comment* |
 | **FCo2.2** | *Administrators* must be able to delete any *comment* |
+
+[[RequirementsDocs/use case/Administrator-comment.png]]
+
+[[RequirementsDocs/use case/User - comment.png]]
