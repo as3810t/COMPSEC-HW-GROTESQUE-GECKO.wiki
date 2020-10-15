@@ -13,12 +13,12 @@
 | **FU3.1** | *Users* must be able to modify their username |
 | **FU3.2** | *Users* must be able to modify their email |
 | **FU3.3** | *Users* must be able to modify their password |
+| **FU3.4** | *Administrators* must be able to delete any *user* |
 | **FU4** | *Administrators* must be able to list all *users* of the service |
 | **FU4.1** | *Administrators* must be able to view the profile of any *user* |
 | **FU4.2** | *Administrators* must be able to modify the profile of any *user* |
 | **FU4.2.1** | *Administrators* must be able to modify the username of any *user* |
 | **FU4.2.2** | *Administrators* must be able to reset the password of any *user* with their email address |
-| **FU4.3** | *Administrators* must be able to delete any *user* |
 
 ### CAFF 
 
