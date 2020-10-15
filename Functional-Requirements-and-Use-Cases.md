@@ -24,13 +24,13 @@
 
 | ID | Requrirement |
 |----|--------------|
-| **FCa1** | After login *anyone* must be able to view the list of *CAFF*s  |
-| **FCa1.1** | After login *anyone* must be able to search the list of *CAFF*s |
-| **FCa1.1.1** | After login *anyone* must be able to search for *CAFF*s by their tags |
-| **FCa1.1.2** | After login *anyone* must be able to search for *CAFF*s by their name |
-| **FCa2** | After login *anyone* must be able to view individual *CAFF*s |
-| **FCa2.1** | After login *anyone* must be able to see a preview of the *CAFF*s |
-| **FCa3** | After login *anyone* must be able to upload *CAFF*s |
+| **FCa1** | *Users* and *Administrators* must be able to view the list of *CAFF*s  |
+| **FCa1.1** | *Users* and *Administrators* must be able to search the list of *CAFF*s |
+| **FCa1.1.1** | *Users* and *Administrators* must be able to search for *CAFF*s by their tags |
+| **FCa1.1.2** | *Users* and *Administrators* must be able to search for *CAFF*s by their name |
+| **FCa2** | *Users* and *Administrators* must be able to view individual *CAFF*s |
+| **FCa2.1** | *Users* and *Administrators* must be able to see a preview of the *CAFF*s |
+| **FCa3** | *Users* and *Administrators* must be able to upload *CAFF*s |
 | **FCa3.1** | *The owner of the CAFF* must be able to modify the *CAFF*'s metadata |
 | **FCa3.1.1** | *The owner of the CAFF* must be able to modify the *CAFF*'s name |
 | **FCa3.1.2** | *The owner of the CAFF* must be able to modify the *CAFF*'s tags |
@@ -40,7 +40,7 @@
 | **FCa3.2.2** | *Administrators* must be able to modify any *CAFF*'s tags |
 | **FCa3.3** | *The owner of the CAFF* must be able to delete the *CAFF* |
 | **FCa3.3** | *Administrators* must be able to delete any *CAFF* |
-| **FCa4** | After login *anyone* must be able to download a *CAFF* |
+| **FCa4** | *Users* and *Administrators* must be able to download a *CAFF* |
 
 ### Comments
 
@@ -51,5 +51,6 @@
 | **FCo1.2** | *Users* must be able to delete their *comment*s |
 | **FCo1.3** | *Users* must not be able to edit other *user*s' *comment*s |
 | **FCo1.4** | *Users* must not be able to delete other *user*s' *comment*s |
-| **FCo1.5** | *Administrators* must be able to edit any *comment* |
-| **FCo1.6** | *Administrators* must be able to delete any *comment*s |
+| **FCo2** | *Administrators* must be able to *comment* on *CAFF*s |
+| **FCo2.1** | *Administrators* must be able to edit any *comment* |
+| **FCo2.2** | *Administrators* must be able to delete any *comment*s |
