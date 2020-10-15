@@ -14,7 +14,7 @@ To ensure a minimal security for the passwords a **password policy** is defined:
 The passwords have to be stored in a secure way. This is accomplished by **hashing** (PBKDF2 with a secure hash function) and **salting** (with a cryptographically secure random generator) the passwords.
 
 ### Database
-To mitigate impersonation, database access is verified in the MySQL query by using certificates.
+To mitigate impersonation, database access is verified in the MySQL query by **using certificates**.
 
 ### Communication
 The communication channel between the server and the clients should be secure, which is ensured by **HTTPS**.
@@ -23,4 +23,5 @@ The communication channel between the server and the clients should be secure, w
 The server and client communication is session based, where secure information transmission is ensured by **JWT** (JSON web token), signed with asymmetric key.
 
 ### DOS attack
-The webshop shall be prepared against Denial-of-Service attacks, which can be accomplished by **rate limiting**.
+Denial-of-Service attack is an attack in which the service is temporally disrupted or unavailable. 
+The webshop shall be prepared against such attacks, which can be accomplished by **rate limiting**.
