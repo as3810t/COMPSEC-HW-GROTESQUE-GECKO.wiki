@@ -14,8 +14,8 @@ During implementation, a code component can be considered ready and passing the 
 During the testing phase, the software component is ready to be released (and tagged accordingly) if:
 
 - Passes the quality gate of the implementation phase
-- Passes the functional tests defined by the [[Testing Plan]]
-- There are no significant vulnerabilities detected during the security testing defined by the [[Testing Plan]] (determined by the development team)
+- Passes the functional tests
+- There are no significant vulnerabilities detected during the security testing (determined by the development team)
 
 During the testing phase, the software is ready to be released (and submitted as a homework) if:
 
