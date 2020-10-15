@@ -12,10 +12,8 @@ The system communicates with two different types of external interactors: the us
 |----|-------------|
 | **SCo1** | *Users* must only be able to view their own personal data (email) |
 | **SCo1.1** | *Administrators* must be able to view the personal data (email) of every *user* |
-| **SCo2** | *Users* must only be able to view their own purchases |
-| **SCo2.1** | *Administrators* must be able to view purchases of every *user* |
-| **SCo3** | Only *administrators* must be able to view the log files |
-| **SCo4** | *No one* must be able to view the password of any *user* or *administrator* |
+| **SCo2** | Only *administrators* must be able to view the log files |
+| **SCo3** | *No one* must be able to view the password of any *user* or *administrator* |
 
 ### Integrity
 
@@ -35,9 +33,7 @@ The system communicates with two different types of external interactors: the us
 | **SI4.2** | *Administrators* must not be able to edit the email address of any *user* |
 | **SI4.3** | *Administrators* must not be able to edit the password of any *user* |
 | **SI5** | Only *Administrators* must be able to delete *user*s |
-| **SI6** | *Users* must only be able to view the purchases they made earlier |
-| **SI6.1** | *Users* must only be able to download *CAFF*s they purchased earlier |
-| **SI7** | *No one* must be able to modify the log files |
+| **SI6** | *No one* must be able to modify the log files |
 
 ### Availability
 
