@@ -10,7 +10,7 @@ We plan to use [SonarCloud](https://sonarcloud.io) for measuring code quality an
 
 SonarCloud integrates with GitHub ([see](https://github.com/apps/sonarcloud)) in a manner that it provides feedback on code quality and security (as well as badges) for each commit and pull request. The review on pull requests is also emitted as a [status check](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/about-status-checks) which can be used to block the merging of pull requests until the issues are fixed.
 
-## Brahch protection rules
+## Branch protection rules
 
 The master branch can only contain code that passes the [[Quality Gates]]. To enforce this rule, we will use GitHub's [branch protection rules](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/configuring-protected-branches) in the following manner:
 
