@@ -34,7 +34,7 @@
 | **FCa3.1** | *The owner of the CAFF* must be able to modify the *CAFF*s metadata |
 | **FCa3.1.1** | *The owner of the CAFF* must be able to modify the *CAFF*s name |
 | **FCa3.1.2** | *The owner of the CAFF* must be able to modify the *CAFF*s tags |
-| **FCa3.1.3** | *Users* that are not *the owner of the CAFF* must not be able to modify the *CAFF*s metadata |
+| **FCa3.1.3** | *Users* that are not *the owner of the CAFF* and not *Administrators* must not be able to modify the *CAFF*s metadata |
 | **FCa3.2** | *The owner of the CAFF* must be able to delete the *CAFF* |
 | **FCa4** | *Users* must be able to download a *CAFF* |
 
