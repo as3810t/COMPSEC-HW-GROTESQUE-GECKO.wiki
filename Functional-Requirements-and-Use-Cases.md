@@ -35,13 +35,8 @@
 | **FCa3.1.1** | *The owner of the CAFF* must be able to modify the *CAFF*s name |
 | **FCa3.1.2** | *The owner of the CAFF* must be able to modify the *CAFF*s tags |
 | **FCa3.1.3** | *Users* that are not *the owner of the CAFF* must not be able to modify the *CAFF*s metadata |
-| **FCa3.2** | *The owner of the CAFF* must be able to download the *CAFF* |
-| **FCa3.3** | *The owner of the CAFF* must be able to delete the *CAFF* |
-| **FCa4** | *Users* must be able to purchase a *CAFF* |
-| **FCa4.1** | *Users* must be able to list their purchased *CAFF*s |
-| **FCa4.2** | *Users* must be able to download their purchased *CAFF*s |
-| **FCa4.3** | *Users* that did not purchase the *CAFF* must not be able to download it |
-| **FCa4.4** | *The owner of the CAFF* must not be able to purchase the *CAFF* |
+| **FCa3.2** | *The owner of the CAFF* must be able to delete the *CAFF* |
+| **FCa4** | *Users* must be able to download a *CAFF* |
 
 ### Comments
 
