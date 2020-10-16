@@ -2,7 +2,7 @@ During the testing phase, the following tools should be used to test for certain
 
 ## Server side
 
-The functional and basic security tests should be developed as end-to-end tests. (TODO... link to testing plan??)
+The functional and basic security tests should be developed as end-to-end tests.
 
 Two key aspects of server side and API security are SQL Injection and XSS (Cross Site Scripting), as described by [OWASP Top 10](https://owasp.org/www-project-top-ten/). To check whether our software is susceptible to such attacks, we will use [sqlmap](http://sqlmap.org/).
 

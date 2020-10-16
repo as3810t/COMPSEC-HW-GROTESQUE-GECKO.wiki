@@ -1,5 +1,5 @@
 ## Testing plan
-To ensure the quality of the system, we use [[security coding standards|Secure-Coding-Standards-and-Checking-Compliance]], introduce various [[quality gates|Quality-Gates]], use multiple [[testing tools|Testing-Tools]] and [[static analysis tools|Static-Analysis-Tools]].
+To ensure the quality of the system, we use [[security coding standards|Secure-Coding-Standards-and-Checking-Compliance]], introduce various [[quality gates|Quality-Gates]], use multiple [[testing tools|Testing-Tools]] and [[static analysis tools|Static Analysis]].
 
 
 ### Security Coding Standards
@@ -23,7 +23,7 @@ _For details see: [[Quality Gates|Quality-Gates]]_
 
 To enforce code quality and security rules defined in Quality Gates, we plan to use the functionality provided by GitHub.
 
-_For details see: [[Quality Gates|Enforcing-Code-Quality-and-Security]]_
+_For details see: [[Enforcing Code Quality and Security|Enforcing-Code-Quality-and-Security]]_
 
 
 ### Testing Tools
@@ -45,4 +45,4 @@ By using static analysis we plan to eliminate most of the vulnerabilities in our
  - SpotBugs
  - SonarCloud
  
-_For detail see: [[Static Analysis Tools|Static-Analysis-Tools]]_
+_For detail see: [[Static Analysis Tools|Static Analysis]]_
