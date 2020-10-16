@@ -8,7 +8,7 @@
 - administrator
 
 **Logical assets**
-- user data (email, username, password, purchase history)
+- user data (email, username, password)
 - CAFF and comment database
 - system data (log files)
 
@@ -26,8 +26,6 @@ The following table contains the identified threats and possible vulnerabilities
 | Writing comments in name of other users/administrators | X | X | X |
 | Editing comments |  |  | X |
 | Editing comments in name of other users/administrators | X | X | X |
-| Making purchases |  |  | X |
-| Making purchases in name of other users/administrators | X | X | X |
 | Uploading files |  |  | X |
 | Uploading in name of other users/administrators | X | X | X |
 | **Tampering** |
@@ -35,9 +33,7 @@ The following table contains the identified threats and possible vulnerabilities
 | Editing the date of comment edit | X | X | X |
 | Modification of the comment editors name | X | X | X |
 | Editing comments of other users/administrators |  | X | X |
-| Modification of purchase history | X | X | X |
 | Downloading a CAFF file |  |  | X |
-| Downloading a CAFF file without purchasing it |  | X | X |
 | Replacing CAFF file | X | X | X |
 | Deleting CAFF file |  |  | X |
 | Deleting CAFF file of other users/administrator |  | X | X |
@@ -58,7 +54,6 @@ The following table contains the identified threats and possible vulnerabilities
 | Gaining access to log files |  | X | X | 
 | Viewing of other users/administrators data |  | X | X |
 | Disclosure of other users/administrators emails | X | X | X |
-| Disclosure the purchase history of other users/administrators | X | X | X |
 | Disclosure of log files | X | X | X |
 | Disclosure of administrator login information | X | X | X |
 | **Denial of service** |
