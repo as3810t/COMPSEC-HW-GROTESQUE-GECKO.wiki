@@ -14,7 +14,7 @@ To ensure a minimal security for the passwords a **password policy** is defined:
 The passwords have to be stored in a secure way. This is accomplished by **hashing** (PBKDF2 with a secure hash function) and **salting** (with a cryptographically secure random generator) the passwords.
 
 ### Database
-To mitigate impersonation, database access is verified in the MySQL query by **using certificates**.
+To mitigate impersonation, the database connection will be **verified by a certificate**, and the server will login to the MySQL server using a client side certificate.
 
 ### Communication
 The communication channel between the server and the clients should be secure, which is ensured by **HTTPS**.
