@@ -22,6 +22,6 @@ The communication channel between the server and the clients should be secure, w
 ### Session
 The server and client communication is session based, where secure information transmission is ensured by **JWT** (JSON web token), signed with asymmetric key.
 
-### DOS attack
+### DoS attack
 Denial-of-Service attack is an attack in which the service is temporally disrupted or unavailable. 
 The webshop shall be prepared against such attacks, which can be accomplished by **rate limiting**.
