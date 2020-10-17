@@ -28,3 +28,15 @@ The user can login with either its username or email and the corresponding passw
 To modify the user data, the user has to present a token it authorizes itself with, and the modified user data. The user can modify its own data, or an administrator can modify the data of any user. However, the administrators cannot modify the email of users and cannot modify the password of users. Instead, the administrators are allowed to force-reset the password of other users, during which the user receives a temporary password in email which it can use for the next few minutes.
 
 [[DesignDocs/sequence_diagrams/user_data_modification.png]]
+
+## User data query
+
+The get the data of a user, the user has to present a token it authorizes itself with. The user can get the user data, if it tries to get its own data or it is an administrator.
+
+[[DesignDocs/sequence_diagrams/user_data_query.png]]
+
+## Log query
+
+The get the logs, the user has to present a token it authorizes itself with. The user can get the logs, if it is an administrator, as the logs might contain sensitive data.
+
+[[DesignDocs/sequence_diagrams/log_data_query.png]]
