@@ -1,0 +1,77 @@
+frame User data modification
+
+actor User
+
+participant "User data manager" as udm
+participant "Email sender" as es
+
+User->udm: modify_user_data(token, user, modified_data)
+activate udm
+
+udm->udm: decode_token(token)
+activate udm
+udm-->udm: user, role
+deactivate udm
+
+alt username modification
+
+alt user is admin, or modifies its own profile
+alt username is already taken
+udm-->User: reject
+else
+udm->udm: do_modify_username(username)
+activate udm
+space 
+udm-->udm: modified_user
+deactivate udm
+udm-->User: modified_user
+end
+else 
+udm-->User: reject
+end
+else email modification
+
+alt user modifies its own profile
+alt email is already used
+udm-->User: reject
+else
+udm->udm: do_modify_email(email)
+activate udm
+space 
+udm-->udm: modified_user
+deactivate udm
+udm-->User: modified_user
+end
+else 
+udm-->User: reject
+end
+
+else password modification
+
+alt user modifies its own password
+udm->udm: do_modify_password(password)
+activate udm
+space 
+udm-->udm: modified_user
+deactivate udm
+udm-->User: modified_user
+else user is admin
+udm->es:send_password_modification_email
+activate es
+es->>User: modify_password_email
+es-->udm:
+deactivate es
+udm->udm: do_reset_password()
+activate udm
+space 
+udm-->udm: modified_user
+deactivate udm
+udm-->User: modified_user
+else
+udm-->User: reject
+end
+
+
+end
+space
+deactivate udm

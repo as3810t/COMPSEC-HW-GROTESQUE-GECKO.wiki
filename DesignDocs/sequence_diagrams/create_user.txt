@@ -1,0 +1,24 @@
+frame Create user
+
+actor User
+
+participant "User data manager" as udm
+
+User->udm: create_user(username, email, password)
+activate udm
+
+alt username is taken:
+udm-->User: reject
+else email is already in use:
+udm-->User: reject
+else else
+
+udm->udm: do_create_user(username, email, password)
+activate udm
+space 
+udm-->udm: user
+deactivate udm
+udm-->User: user
+end
+space
+deactivate udm

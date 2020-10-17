@@ -1,0 +1,23 @@
+frame Log query
+
+actor User
+
+participant "Log data manager" as ldm
+participant "User data manager" as udm
+
+
+User->ldm: query_log_data(token)
+activate ldm
+
+ldm->udm: decode_token(token)
+activate udm
+ldm-->udm: user, role
+deactivate udm
+
+alt user is admin
+ldm-->User: log_data
+else 
+ldm-->User: reject
+end
+space 
+deactivate ldm

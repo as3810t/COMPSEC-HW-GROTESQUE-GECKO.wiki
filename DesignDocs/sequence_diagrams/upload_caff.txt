@@ -1,0 +1,28 @@
+frame Upload CAFF
+
+actor User
+
+participant "CAFF data manager" as cdm
+participant "User data manager" as udm
+
+User->cdm: upload_caff(token, caff)
+activate cdm
+
+cdm->udm: decode_token(token)
+activate udm
+udm-->cdm: user, role
+deactivate udm
+
+alt caff is not valid
+cdm-->User: reject
+else
+cdm->cdm: generate_preview(caff)
+activate cdm
+space 
+cdm-->cdm: preview
+deactivate cdm
+cdm-->User: caff_data
+end
+
+space 
+deactivate cdm

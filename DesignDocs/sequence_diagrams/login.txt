@@ -1,0 +1,34 @@
+frame Login
+
+actor User
+
+participant "User data manager" as udm
+
+activate udm
+alt
+User->udm: login(username, password)
+else
+User->udm: login(email, password)
+end
+
+alt password does not match
+udm-->User: reject
+else else
+
+udm->udm: do_login(username, password)
+activate udm
+space 
+udm-->udm: user, role
+deactivate udm
+
+udm->udm: create_token(user, role)
+activate udm
+space 
+udm-->udm: token
+deactivate udm
+udm-->User: token
+end
+
+
+space
+deactivate udm

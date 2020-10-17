@@ -1,0 +1,32 @@
+frame Purchase CAFF
+
+actor User
+
+participant "CAFF data manager" as cdm
+participant "User data manager" as udm
+
+User->cdm: purchase_caff(caff)
+activate cdm
+cdm->udm: get_user_data(user)
+activate udm
+udm-->cdm: user_data
+deactivate udm
+
+cdm->cdm: get_caff_data(caff)
+activate cdm
+cdm-->cdm: caff_data
+deactivate cdm
+
+alt caff is already purchased
+cdm-->User: reject
+else
+cdm->udm: purchase_caff(user, caff)
+activate udm
+space 
+udm-->cdm: caff_data
+deactivate udm
+cdm-->User: caff_data
+end
+
+space 
+deactivate cdm

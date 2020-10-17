@@ -1,0 +1,24 @@
+frame User data query
+
+actor User
+
+participant "User data manager" as udm
+
+User->udm: query_user_data(token, user)
+activate udm
+
+
+udm->udm: decode_token(token)
+activate udm
+udm-->udm: user, role
+deactivate udm
+
+
+alt user is admin, or queries its own profile
+udm-->User: user_data
+else 
+udm-->User: reject
+
+end
+space
+deactivate udm
