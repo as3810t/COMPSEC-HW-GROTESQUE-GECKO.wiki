@@ -13,4 +13,18 @@ The user can create an account by choosing a username, and entering an email add
 - The email is already used
 - The password does not meet the policy
 
+Otherwise the user account is created.
+
 [[DesignDocs/sequence_diagrams/create_user.png]]
+
+## Login
+
+The user can login with either its username or email and the corresponding password. If the password matches the user successfully logs in, and the system generates token that will be expected of the user in subsequent requests in the session.
+
+[[DesignDocs/sequence_diagrams/login.png]]
+
+## User data modification
+
+To modify the user data, the user has to present a token it authorizes itself with, and the modified user data. The user can modify its own data, or an administrator can modify the data of any user. However, the administrators cannot modify the email of users and cannot modify the password of users. Instead, the administrators are allowed to force-reset the password of other users, during which the user receives a temporary password in email which it can use for the next few minutes.
+
+[[DesignDocs/sequence_diagrams/user_data_modification.png]]
