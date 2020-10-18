@@ -37,7 +37,7 @@ The get the data of a user, the user has to present a token it authorizes itself
 
 ## Log query
 
-The get the logs, the user has to present a token it authorizes itself with. The user can get the logs, if it is an administrator, as the logs might contain sensitive data.
+To get the logs, the user has to present a token it authorizes itself with. The user can get the logs, if it is an administrator, as the logs might contain sensitive data.
 
 [[DesignDocs/sequence_diagrams/log_data_query.png]]
 
