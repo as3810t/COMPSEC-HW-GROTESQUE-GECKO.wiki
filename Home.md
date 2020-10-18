@@ -15,6 +15,7 @@ Welcome to the COMPSEC-HW-GROTESQUE-GECKO wiki, which contains the documentation
   - [[Threat Assessment]]
   - [[Quality Gates]]
 - [[Design]]
+  - [[Chosen Technologies]]
   - [[Required Security Functionalities]]
   - [[Structural Model of the System]]
   - [[Behavioral Model of the System]]
