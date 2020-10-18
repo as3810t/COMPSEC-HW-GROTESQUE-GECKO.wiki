@@ -14,7 +14,7 @@ Some of the checks that are useful to have are:
 
 ## SonarCloud
 
-[SonarCloud](https://sonarcloud.io) is a free tool for open-source projects that analyses code written in various languages, including our target languages: Java, C, Kotlin. SonarCloud analysis the software in question using various methods, and reports issues regarding maintainability, reliability, and **security**. We also plan to use this tool to verify our compliance to the secure coding standards ([[see|Secure Coding Standards and Checking Compliance]]). SonacCloud integrates with SpotBugs, so the issues can be summarized and dealt with on a single user interface.
+[SonarCloud](https://sonarcloud.io) is a free tool for open-source projects that analyses code written in various languages, including our target languages: Java, C, Kotlin. SonarCloud analysis the software in question using various methods, and reports issues regarding maintainability, reliability, and **security**. We also plan to use this tool to verify our compliance to the secure coding standards ([[see|Secure Coding Standards and Checking Compliance]]). SonarCloud integrates with SpotBugs, so the issues can be summarized and dealt with on a single user interface.
 
 An extensive list of [rules](https://rules.sonarsource.com/) is available, targeting our technologies:
 
