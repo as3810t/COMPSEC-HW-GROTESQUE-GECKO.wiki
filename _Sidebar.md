@@ -9,6 +9,7 @@
 
 **[[Design]]**
 
+- [[Chosen Technologies]]
 - [[Required Security Functionalities]]
 - [[Structural Model of the System]]
 - [[Behavioral Model of the System]]
