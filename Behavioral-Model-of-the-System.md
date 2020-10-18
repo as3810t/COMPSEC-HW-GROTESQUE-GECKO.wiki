@@ -40,3 +40,35 @@ The get the data of a user, the user has to present a token it authorizes itself
 The get the logs, the user has to present a token it authorizes itself with. The user can get the logs, if it is an administrator, as the logs might contain sensitive data.
 
 [[DesignDocs/sequence_diagrams/log_data_query.png]]
+
+## Upload CAFF
+
+To upload a CAFF, the user has to present a token it authorizes itself with. Then the CAFF is validated, and a preview version is generated.
+
+[[DesignDocs/sequence_diagrams/upload_caff.png]]
+
+## Download CAFF
+
+To download a CAFF, the user has to present a token it authorizes itself with. Then the CAFF can be downloaded.
+
+[[DesignDocs/sequence_diagrams/download_caff.png]]
+
+## Search CAFF
+
+To search for a CAFF, the user has to present a token it authorizes itself with. Then the CAFF can be searched for by either the title, or by its associated tags.
+
+[[DesignDocs/sequence_diagrams/search_caff.png]]
+
+## Preview CAFF
+
+To look the preview of a CAFF, the user has to present a token it authorizes itself with. Then the preview can be downloaded.
+
+[[DesignDocs/sequence_diagrams/preview_caff.png]]
+
+## Modify CAFF
+
+To modify a CAFF, the user has to present a token it authorizes itself with. The user can only modify the CAFF, if it is its own, or the user is an administrator. 
+
+[[DesignDocs/sequence_diagrams/modify_caff.png]]
+
+
