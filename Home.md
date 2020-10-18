@@ -23,4 +23,5 @@ Welcome to the COMPSEC-HW-GROTESQUE-GECKO wiki, which contains the documentation
   - [[Static Analysis]]
   - [[Enforcing Code Quality and Security]]
 - [[Testing]]
+  - [[Testing Tools]]
   - [[Testing Plan]]
