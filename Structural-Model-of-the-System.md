@@ -15,6 +15,7 @@ For a better understanding of the system's structure the following UML diagram h
 - **CAFF search:** The inteface used for searching among uploaded CAFF files.
 - **CAFF preview:** The interface used for getting CAFF previews.
 - **CAFF modification:** The interface used for modifying CAFF files' metadata.
+- **CAFF delete:** The interface used for deleting CAFF files.
 - **Comment on CAFF:** Users can use this interface to write comments on one of the uploaded CAFF files.
 - **Edit comment:** This interface can be used to edit the logged in user's comments, or an administrator can edit any user's comment.
 - **Delete comment:** This interface can be used to delete the logged in user's comments, or an administrator can delete any user's comment.
