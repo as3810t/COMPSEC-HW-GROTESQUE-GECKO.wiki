@@ -15,7 +15,7 @@ deactivate udm
 
 alt user is admin or tries to modify own CAFF
 
-cdm->cdm: modify_caff(caff)
+cdm->cdm: do_modify_caff(caff)
 activate cdm
 space 
 cdm-->cdm: caff_data
