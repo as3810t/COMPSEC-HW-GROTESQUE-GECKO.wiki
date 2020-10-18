@@ -71,4 +71,22 @@ To modify a CAFF, the user has to present a token it authorizes itself with. The
 
 [[DesignDocs/sequence_diagrams/modify_caff.png]]
 
+## Comment on CAFF
+
+To comment on a CAFF, the user has to present a token it authorizes itself with. 
+
+[[DesignDocs/sequence_diagrams/make_comment.png]]
+
+## Edit comment
+
+To edit a comment on a CAFF, the user has to present a token it authorizes itself with. The user can only edit its own comment or any comment if it is an administrator.
+
+[[DesignDocs/sequence_diagrams/edit_comment.png]]
+
+## Delete comment
+
+To delete a comment on a CAFF, the user has to present a token it authorizes itself with. The user can only delete its own comment or any comment if it is an administrator.
+
+[[DesignDocs/sequence_diagrams/delete_comment.png]]
+
 
