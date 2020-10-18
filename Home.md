@@ -7,6 +7,10 @@ Welcome to the COMPSEC-HW-GROTESQUE-GECKO wiki, which contains the documentation
 - Krisztián Sárváry
 - Mihály Dobos-Kovács
 
+## Phases
+
+- [[Phase 1: Specification and Design]]
+
 ## Documents
 
 - [[Requirements]]
