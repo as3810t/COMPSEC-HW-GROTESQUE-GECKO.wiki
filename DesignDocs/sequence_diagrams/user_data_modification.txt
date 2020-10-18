@@ -48,7 +48,7 @@ end
 
 else password modification
 
-alt user modifies its own password
+alt user modifies its own password and the password meets the policy
 udm->udm: do_modify_password(password)
 activate udm
 space 

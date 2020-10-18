@@ -13,6 +13,8 @@ end
 
 alt password does not match
 udm-->User: reject
+else password is temporary an expired
+udm-->User: reject
 else else
 
 udm->udm: do_login(username, password)

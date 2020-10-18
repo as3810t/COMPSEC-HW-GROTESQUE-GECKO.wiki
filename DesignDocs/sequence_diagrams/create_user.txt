@@ -7,9 +7,11 @@ participant "User data manager" as udm
 User->udm: create_user(username, email, password)
 activate udm
 
-alt username is taken:
+alt username is taken
 udm-->User: reject
-else email is already in use:
+else email is already in use
+udm-->User: reject
+else password does not meet the policy
 udm-->User: reject
 else else
 
