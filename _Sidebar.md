@@ -1,5 +1,5 @@
 **[[Home]]**
-- [[Phase 1: Specification and Design]]
+- [Phase 1: Specification and Design (October 18., 2020)](https://github.com/as3810t/COMPSEC-HW-GROTESQUE-GECKO/wiki/Phase-1:-Specification-and-Design-(October-18.,-2020)/7bb27f335e3e19f2fd61251e5b1292fcbe4bf773)
 
 **[[Requirements]]**
 
