@@ -1,3 +1,5 @@
+This page contains the links to the documents submitted for the first phase of the homework.
+
 - [[Requirements]]
   - [[Functional Requirements and Use Cases]]
   - [[Security Requirements and Objectives]]
