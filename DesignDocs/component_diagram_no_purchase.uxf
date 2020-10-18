@@ -5,7 +5,7 @@
     <id>UMLGeneric</id>
     <coordinates>
       <x>520</x>
-      <y>170</y>
+      <y>180</y>
       <w>710</w>
       <h>690</h>
     </coordinates>
@@ -18,7 +18,7 @@ halign=left
     <id>Relation</id>
     <coordinates>
       <x>370</x>
-      <y>210</y>
+      <y>220</y>
       <w>170</w>
       <h>30</h>
     </coordinates>
@@ -29,7 +29,7 @@ halign=left
     <id>Text</id>
     <coordinates>
       <x>230</x>
-      <y>190</y>
+      <y>200</y>
       <w>130</w>
       <h>50</h>
     </coordinates>
@@ -42,7 +42,7 @@ valign=center</panel_attributes>
     <id>Text</id>
     <coordinates>
       <x>230</x>
-      <y>240</y>
+      <y>250</y>
       <w>130</w>
       <h>40</h>
     </coordinates>
@@ -55,7 +55,7 @@ valign=center</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>370</x>
-      <y>250</y>
+      <y>260</y>
       <w>170</w>
       <h>30</h>
     </coordinates>
@@ -66,7 +66,7 @@ valign=center</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>370</x>
-      <y>290</y>
+      <y>300</y>
       <w>170</w>
       <h>30</h>
     </coordinates>
@@ -77,7 +77,7 @@ valign=center</panel_attributes>
     <id>Text</id>
     <coordinates>
       <x>230</x>
-      <y>270</y>
+      <y>280</y>
       <w>130</w>
       <h>50</h>
     </coordinates>
@@ -90,7 +90,7 @@ valign=center</panel_attributes>
     <id>Text</id>
     <coordinates>
       <x>230</x>
-      <y>320</y>
+      <y>330</y>
       <w>130</w>
       <h>40</h>
     </coordinates>
@@ -103,7 +103,7 @@ valign=center</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>370</x>
-      <y>330</y>
+      <y>340</y>
       <w>170</w>
       <h>30</h>
     </coordinates>
@@ -114,7 +114,7 @@ valign=center</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>370</x>
-      <y>430</y>
+      <y>440</y>
       <w>170</w>
       <h>30</h>
     </coordinates>
@@ -125,7 +125,7 @@ valign=center</panel_attributes>
     <id>Text</id>
     <coordinates>
       <x>230</x>
-      <y>420</y>
+      <y>430</y>
       <w>130</w>
       <h>40</h>
     </coordinates>
@@ -138,7 +138,7 @@ valign=center</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>370</x>
-      <y>470</y>
+      <y>480</y>
       <w>170</w>
       <h>30</h>
     </coordinates>
@@ -149,7 +149,7 @@ valign=center</panel_attributes>
     <id>Text</id>
     <coordinates>
       <x>230</x>
-      <y>460</y>
+      <y>470</y>
       <w>130</w>
       <h>40</h>
     </coordinates>
@@ -162,7 +162,7 @@ valign=center</panel_attributes>
     <id>Text</id>
     <coordinates>
       <x>230</x>
-      <y>500</y>
+      <y>510</y>
       <w>130</w>
       <h>40</h>
     </coordinates>
@@ -175,7 +175,7 @@ valign=center</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>370</x>
-      <y>510</y>
+      <y>520</y>
       <w>170</w>
       <h>30</h>
     </coordinates>
@@ -186,7 +186,7 @@ valign=center</panel_attributes>
     <id>Text</id>
     <coordinates>
       <x>230</x>
-      <y>540</y>
+      <y>550</y>
       <w>130</w>
       <h>40</h>
     </coordinates>
@@ -199,7 +199,7 @@ valign=center</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>370</x>
-      <y>550</y>
+      <y>560</y>
       <w>170</w>
       <h>30</h>
     </coordinates>
@@ -210,11 +210,11 @@ valign=center</panel_attributes>
     <id>Text</id>
     <coordinates>
       <x>230</x>
-      <y>570</y>
+      <y>630</y>
       <w>130</w>
       <h>50</h>
     </coordinates>
-    <panel_attributes>CAFF modification
+    <panel_attributes>CAFF delete
 style=wordwrap
 valign=center</panel_attributes>
     <additional_attributes/>
@@ -223,31 +223,7 @@ valign=center</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>370</x>
-      <y>590</y>
-      <w>170</w>
-      <h>30</h>
-    </coordinates>
-    <panel_attributes>lt=[]-()</panel_attributes>
-    <additional_attributes>150.0;10.0;10.0;10.0</additional_attributes>
-  </element>
-  <element>
-    <id>Text</id>
-    <coordinates>
-      <x>230</x>
-      <y>640</y>
-      <w>130</w>
-      <h>50</h>
-    </coordinates>
-    <panel_attributes>Comment on CAFF
-style=wordwrap
-valign=center</panel_attributes>
-    <additional_attributes/>
-  </element>
-  <element>
-    <id>Relation</id>
-    <coordinates>
-      <x>370</x>
-      <y>660</y>
+      <y>600</y>
       <w>170</w>
       <h>30</h>
     </coordinates>
@@ -260,6 +236,30 @@ valign=center</panel_attributes>
       <x>230</x>
       <y>690</y>
       <w>130</w>
+      <h>50</h>
+    </coordinates>
+    <panel_attributes>Comment on CAFF
+style=wordwrap
+valign=center</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>370</x>
+      <y>710</y>
+      <w>170</w>
+      <h>30</h>
+    </coordinates>
+    <panel_attributes>lt=[]-()</panel_attributes>
+    <additional_attributes>150.0;10.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Text</id>
+    <coordinates>
+      <x>230</x>
+      <y>740</y>
+      <w>130</w>
       <h>40</h>
     </coordinates>
     <panel_attributes>Edit comment
@@ -271,7 +271,7 @@ valign=center</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>370</x>
-      <y>700</y>
+      <y>750</y>
       <w>170</w>
       <h>30</h>
     </coordinates>
@@ -282,7 +282,7 @@ valign=center</panel_attributes>
     <id>Text</id>
     <coordinates>
       <x>230</x>
-      <y>730</y>
+      <y>780</y>
       <w>130</w>
       <h>40</h>
     </coordinates>
@@ -295,7 +295,7 @@ valign=center</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>370</x>
-      <y>740</y>
+      <y>790</y>
       <w>170</w>
       <h>30</h>
     </coordinates>
@@ -306,7 +306,7 @@ valign=center</panel_attributes>
     <id>UMLGeneric</id>
     <coordinates>
       <x>710</x>
-      <y>630</y>
+      <y>640</y>
       <w>170</w>
       <h>70</h>
     </coordinates>
@@ -319,7 +319,7 @@ valign=center
     <id>UMLGeneric</id>
     <coordinates>
       <x>990</x>
-      <y>530</y>
+      <y>540</y>
       <w>170</w>
       <h>70</h>
     </coordinates>
@@ -333,7 +333,7 @@ valign=center
     <id>UMLGeneric</id>
     <coordinates>
       <x>990</x>
-      <y>400</y>
+      <y>410</y>
       <w>170</w>
       <h>70</h>
     </coordinates>
@@ -347,7 +347,7 @@ valign=center
     <id>UMLGeneric</id>
     <coordinates>
       <x>710</x>
-      <y>270</y>
+      <y>280</y>
       <w>170</w>
       <h>70</h>
     </coordinates>
@@ -360,7 +360,7 @@ valign=center
     <id>Relation</id>
     <coordinates>
       <x>870</x>
-      <y>310</y>
+      <y>320</y>
       <w>240</w>
       <h>140</h>
     </coordinates>
@@ -373,7 +373,7 @@ valign=center
     <id>Relation</id>
     <coordinates>
       <x>870</x>
-      <y>320</y>
+      <y>330</y>
       <w>140</w>
       <h>230</h>
     </coordinates>
@@ -386,7 +386,7 @@ valign=center
     <id>UMLGeneric</id>
     <coordinates>
       <x>990</x>
-      <y>650</y>
+      <y>660</y>
       <w>170</w>
       <h>70</h>
     </coordinates>
@@ -400,7 +400,7 @@ valign=center
     <id>Relation</id>
     <coordinates>
       <x>870</x>
-      <y>660</y>
+      <y>670</y>
       <w>140</w>
       <h>50</h>
     </coordinates>
@@ -413,7 +413,7 @@ valign=center
     <id>Relation</id>
     <coordinates>
       <x>870</x>
-      <y>560</y>
+      <y>570</y>
       <w>140</w>
       <h>110</h>
     </coordinates>
@@ -426,7 +426,7 @@ valign=center
     <id>Text</id>
     <coordinates>
       <x>230</x>
-      <y>360</y>
+      <y>370</y>
       <w>130</w>
       <h>40</h>
     </coordinates>
@@ -439,7 +439,7 @@ valign=center</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>370</x>
-      <y>370</y>
+      <y>380</y>
       <w>170</w>
       <h>30</h>
     </coordinates>
@@ -450,7 +450,7 @@ valign=center</panel_attributes>
     <id>UMLGeneric</id>
     <coordinates>
       <x>710</x>
-      <y>40</y>
+      <y>50</y>
       <w>170</w>
       <h>70</h>
     </coordinates>
@@ -463,7 +463,7 @@ valign=center
     <id>Relation</id>
     <coordinates>
       <x>780</x>
-      <y>100</y>
+      <y>110</y>
       <w>30</w>
       <h>190</h>
     </coordinates>
@@ -475,7 +475,7 @@ valign=center
     <id>UMLGeneric</id>
     <coordinates>
       <x>990</x>
-      <y>270</y>
+      <y>280</y>
       <w>170</w>
       <h>70</h>
     </coordinates>
@@ -489,7 +489,7 @@ valign=center
     <id>Relation</id>
     <coordinates>
       <x>1220</x>
-      <y>280</y>
+      <y>290</y>
       <w>130</w>
       <h>50</h>
     </coordinates>
@@ -500,7 +500,7 @@ valign=center
     <id>Text</id>
     <coordinates>
       <x>1350</x>
-      <y>280</y>
+      <y>290</y>
       <w>130</w>
       <h>40</h>
     </coordinates>
@@ -513,7 +513,7 @@ valign=center</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>870</x>
-      <y>290</y>
+      <y>300</y>
       <w>140</w>
       <h>50</h>
     </coordinates>
@@ -526,7 +526,7 @@ valign=center</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>670</x>
-      <y>420</y>
+      <y>430</y>
       <w>100</w>
       <h>230</h>
     </coordinates>
@@ -538,7 +538,7 @@ valign=center</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>750</x>
-      <y>330</y>
+      <y>340</y>
       <w>30</w>
       <h>130</h>
     </coordinates>
@@ -551,7 +551,7 @@ valign=center</panel_attributes>
     <id>Text</id>
     <coordinates>
       <x>780</x>
-      <y>380</y>
+      <y>390</y>
       <w>90</w>
       <h>50</h>
     </coordinates>
@@ -564,7 +564,7 @@ valign=center</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>520</x>
-      <y>210</y>
+      <y>220</y>
       <w>210</w>
       <h>100</h>
     </coordinates>
@@ -575,7 +575,7 @@ valign=center</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>520</x>
-      <y>250</y>
+      <y>260</y>
       <w>210</w>
       <h>60</h>
     </coordinates>
@@ -586,7 +586,7 @@ valign=center</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>520</x>
-      <y>280</y>
+      <y>290</y>
       <w>210</w>
       <h>40</h>
     </coordinates>
@@ -597,7 +597,7 @@ valign=center</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>520</x>
-      <y>280</y>
+      <y>290</y>
       <w>210</w>
       <h>80</h>
     </coordinates>
@@ -608,7 +608,7 @@ valign=center</panel_attributes>
     <id>UMLGeneric</id>
     <coordinates>
       <x>710</x>
-      <y>490</y>
+      <y>500</y>
       <w>170</w>
       <h>70</h>
     </coordinates>
@@ -621,7 +621,7 @@ valign=center
     <id>Relation</id>
     <coordinates>
       <x>520</x>
-      <y>370</y>
+      <y>380</y>
       <w>210</w>
       <h>150</h>
     </coordinates>
@@ -632,7 +632,7 @@ valign=center
     <id>Relation</id>
     <coordinates>
       <x>760</x>
-      <y>420</y>
+      <y>430</y>
       <w>80</w>
       <h>90</h>
     </coordinates>
@@ -644,7 +644,7 @@ valign=center
     <id>Relation</id>
     <coordinates>
       <x>870</x>
-      <y>530</y>
+      <y>540</y>
       <w>140</w>
       <h>50</h>
     </coordinates>
@@ -657,7 +657,7 @@ valign=center
     <id>Relation</id>
     <coordinates>
       <x>520</x>
-      <y>430</y>
+      <y>440</y>
       <w>210</w>
       <h>240</h>
     </coordinates>
@@ -668,7 +668,7 @@ valign=center
     <id>Relation</id>
     <coordinates>
       <x>520</x>
-      <y>510</y>
+      <y>520</y>
       <w>210</w>
       <h>160</h>
     </coordinates>
@@ -679,7 +679,7 @@ valign=center
     <id>Relation</id>
     <coordinates>
       <x>520</x>
-      <y>550</y>
+      <y>560</y>
       <w>210</w>
       <h>120</h>
     </coordinates>
@@ -690,7 +690,7 @@ valign=center
     <id>Relation</id>
     <coordinates>
       <x>520</x>
-      <y>590</y>
+      <y>600</y>
       <w>210</w>
       <h>80</h>
     </coordinates>
@@ -701,7 +701,7 @@ valign=center
     <id>Relation</id>
     <coordinates>
       <x>520</x>
-      <y>470</y>
+      <y>480</y>
       <w>210</w>
       <h>200</h>
     </coordinates>
@@ -712,18 +712,7 @@ valign=center
     <id>Relation</id>
     <coordinates>
       <x>520</x>
-      <y>640</y>
-      <w>210</w>
-      <h>90</h>
-    </coordinates>
-    <panel_attributes>lt=-</panel_attributes>
-    <additional_attributes>190.0;10.0;10.0;70.0</additional_attributes>
-  </element>
-  <element>
-    <id>Relation</id>
-    <coordinates>
-      <x>520</x>
-      <y>640</y>
+      <y>650</y>
       <w>210</w>
       <h>130</h>
     </coordinates>
@@ -734,18 +723,29 @@ valign=center
     <id>Relation</id>
     <coordinates>
       <x>520</x>
-      <y>640</y>
+      <y>650</y>
       <w>210</w>
-      <h>50</h>
+      <h>170</h>
     </coordinates>
     <panel_attributes>lt=-</panel_attributes>
-    <additional_attributes>190.0;10.0;10.0;30.0</additional_attributes>
+    <additional_attributes>190.0;10.0;10.0;150.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>520</x>
+      <y>650</y>
+      <w>210</w>
+      <h>90</h>
+    </coordinates>
+    <panel_attributes>lt=-</panel_attributes>
+    <additional_attributes>190.0;10.0;10.0;70.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
       <x>1150</x>
-      <y>290</y>
+      <y>300</y>
       <w>90</w>
       <h>30</h>
     </coordinates>
@@ -756,7 +756,7 @@ valign=center
     <id>UMLNote</id>
     <coordinates>
       <x>1260</x>
-      <y>390</y>
+      <y>400</y>
       <w>160</w>
       <h>80</h>
     </coordinates>
@@ -770,7 +770,7 @@ high: personal data</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>300</x>
-      <y>150</y>
+      <y>160</y>
       <w>230</w>
       <h>240</h>
     </coordinates>
@@ -781,7 +781,7 @@ high: personal data</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>1150</x>
-      <y>420</y>
+      <y>430</y>
       <w>130</w>
       <h>30</h>
     </coordinates>
@@ -792,7 +792,7 @@ high: personal data</panel_attributes>
     <id>UMLNote</id>
     <coordinates>
       <x>1260</x>
-      <y>170</y>
+      <y>180</y>
       <w>160</w>
       <h>60</h>
     </coordinates>
@@ -805,7 +805,7 @@ high: personal data</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>1150</x>
-      <y>200</y>
+      <y>210</y>
       <w>130</w>
       <h>100</h>
     </coordinates>
@@ -816,7 +816,7 @@ high: personal data</panel_attributes>
     <id>UMLNote</id>
     <coordinates>
       <x>1260</x>
-      <y>650</y>
+      <y>660</y>
       <w>160</w>
       <h>60</h>
     </coordinates>
@@ -829,7 +829,7 @@ integrity: CAFF data, comment data</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>1150</x>
-      <y>670</y>
+      <y>680</y>
       <w>130</w>
       <h>30</h>
     </coordinates>
@@ -840,7 +840,7 @@ integrity: CAFF data, comment data</panel_attributes>
     <id>UMLNote</id>
     <coordinates>
       <x>1260</x>
-      <y>530</y>
+      <y>540</y>
       <w>160</w>
       <h>60</h>
     </coordinates>
@@ -853,7 +853,7 @@ high: log data</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>1150</x>
-      <y>550</y>
+      <y>560</y>
       <w>130</w>
       <h>30</h>
     </coordinates>
@@ -864,7 +864,7 @@ high: log data</panel_attributes>
     <id>UMLNote</id>
     <coordinates>
       <x>500</x>
-      <y>70</y>
+      <y>80</y>
       <w>160</w>
       <h>60</h>
     </coordinates>
@@ -878,7 +878,7 @@ high: personal data
     <id>Relation</id>
     <coordinates>
       <x>520</x>
-      <y>120</y>
+      <y>130</y>
       <w>110</w>
       <h>190</h>
     </coordinates>
@@ -889,7 +889,7 @@ high: personal data
     <id>UMLNote</id>
     <coordinates>
       <x>330</x>
-      <y>70</y>
+      <y>80</y>
       <w>160</w>
       <h>60</h>
     </coordinates>
@@ -903,7 +903,7 @@ high: personal data
     <id>Relation</id>
     <coordinates>
       <x>460</x>
-      <y>120</y>
+      <y>130</y>
       <w>70</w>
       <h>230</h>
     </coordinates>
@@ -914,7 +914,7 @@ high: personal data
     <id>UMLNote</id>
     <coordinates>
       <x>150</x>
-      <y>110</y>
+      <y>120</y>
       <w>160</w>
       <h>60</h>
     </coordinates>
@@ -928,7 +928,7 @@ high: log data
     <id>UMLNote</id>
     <coordinates>
       <x>60</x>
-      <y>590</y>
+      <y>560</y>
       <w>160</w>
       <h>50</h>
     </coordinates>
@@ -940,18 +940,18 @@ integrity: CAFF data</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>210</x>
-      <y>600</y>
+      <y>580</y>
       <w>320</w>
       <h>40</h>
     </coordinates>
     <panel_attributes>lt=..</panel_attributes>
-    <additional_attributes>10.0;20.0;300.0;10.0</additional_attributes>
+    <additional_attributes>10.0;10.0;300.0;20.0</additional_attributes>
   </element>
   <element>
     <id>UMLNote</id>
     <coordinates>
       <x>60</x>
-      <y>670</y>
+      <y>720</y>
       <w>160</w>
       <h>50</h>
     </coordinates>
@@ -963,11 +963,46 @@ integrity: comment data</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>210</x>
-      <y>680</y>
+      <y>730</y>
       <w>320</w>
       <h>40</h>
     </coordinates>
     <panel_attributes>lt=..</panel_attributes>
     <additional_attributes>10.0;10.0;300.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>370</x>
+      <y>640</y>
+      <w>170</w>
+      <h>30</h>
+    </coordinates>
+    <panel_attributes>lt=[]-()</panel_attributes>
+    <additional_attributes>150.0;10.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Text</id>
+    <coordinates>
+      <x>230</x>
+      <y>590</y>
+      <w>130</w>
+      <h>50</h>
+    </coordinates>
+    <panel_attributes>CAFF modification
+style=wordwrap
+valign=center</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>520</x>
+      <y>640</y>
+      <w>210</w>
+      <h>40</h>
+    </coordinates>
+    <panel_attributes>lt=-</panel_attributes>
+    <additional_attributes>190.0;20.0;10.0;10.0</additional_attributes>
   </element>
 </diagram>
