@@ -24,7 +24,7 @@ The fuzzing of the CAFF parser also was a two-part job. First, we fuzzed the CIF
 
 To fuzz the CIFF parser, we created a [helper program](https://github.com/as3810t/COMPSEC-HW-GROTESQUE-GECKO/blob/main/native/tools/ciff-cli.c), that takes the file to parse as a command line argument, parses the CIFF file and then converts it to BMP if the parsing is successful.
 
-The logs of the fuzzing can be downloaded from [here|TestingDocs/fuzz_ciff.zip]. AFL generated 108 different inputs which can be seen in the [ciff-fuzz](https://github.com/as3810t/COMPSEC-HW-GROTESQUE-GECKO/tree/main/native/test/ciff-fuzz) folder. The most important statistics of the fuzzing are listed below:
+The logs of the fuzzing can be downloaded from [[here|TestingDocs/fuzz_ciff.zip]]. AFL generated 108 different inputs which can be seen in the [ciff-fuzz](https://github.com/as3810t/COMPSEC-HW-GROTESQUE-GECKO/tree/main/native/test/ciff-fuzz) folder. The most important statistics of the fuzzing are listed below:
 
 | Parameter | Value |
 | --------- | ----- |
@@ -39,7 +39,7 @@ The logs of the fuzzing can be downloaded from [here|TestingDocs/fuzz_ciff.zip].
 
 To fuzz the CAFF parser, we created a [helper program](https://github.com/as3810t/COMPSEC-HW-GROTESQUE-GECKO/blob/main/native/tools/caff-cli.c), that takes the file to parse as a command line argument, parses the CAFF file and then converts it to BMP if the parsing is successful.
 
-The logs of the fuzzing can be downloaded from [here|TestingDocs/fuzz_caff.zip]. AFL generated 72 different inputs which can be seen in the [caff-fuzz](https://github.com/as3810t/COMPSEC-HW-GROTESQUE-GECKO/tree/main/native/test/caff-fuzz) folder. The most important statistics of the fuzzing are listed below:
+The logs of the fuzzing can be downloaded from [[here|TestingDocs/fuzz_caff.zip]]. AFL generated 72 different inputs which can be seen in the [caff-fuzz](https://github.com/as3810t/COMPSEC-HW-GROTESQUE-GECKO/tree/main/native/test/caff-fuzz) folder. The most important statistics of the fuzzing are listed below:
 
 | Parameter | Value |
 | --------- | ----- |
