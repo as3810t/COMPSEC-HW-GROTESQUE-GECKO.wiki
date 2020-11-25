@@ -49,3 +49,9 @@ message PreviewResponse {
 ```
 
 The GRPC server that exposes this service and calls the native component is implemented in the [native-component](https://github.com/as3810t/COMPSEC-HW-GROTESQUE-GECKO/tree/main/native-component) folder of the root of the repository.
+
+## Limitations of the implementation
+
+The CIFF format encodes both the width and the height of the picture on 8 bytes. However, representing an image with both width and heigth of 2^64 would require more than 36 exabytes of RAM, which is unrealistic assumption.
+
+Due to this observation, we decided to limit the supported image sizes to maximum 8K resolution (7680 x 4320 pixels). Moreover, to limit the data flowing through our networks, and to provide acceptable response times we also decided to limit the processed image sizes to be maximum 10 MB.

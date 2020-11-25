@@ -22,6 +22,7 @@
 - [[Enforcing Code Quality and Security]]
 - [[Architectural Overview]]
   - [[Native Component]]
+  - [[Server Side]]
 
 **[[Testing]]**
 
