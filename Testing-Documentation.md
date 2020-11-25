@@ -1,0 +1,3 @@
+The testing documentations can be found in the following documents:
+
+- [[Testing the Native Component]]

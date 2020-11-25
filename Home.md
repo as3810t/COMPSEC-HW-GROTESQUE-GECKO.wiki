@@ -35,3 +35,5 @@ Welcome to the COMPSEC-HW-GROTESQUE-GECKO wiki, which contains the documentation
 - [[Testing]]
   - [[Testing Tools]]
   - [[Testing Plan]]
+  - [[Testing Documentation]]
+    - [[Testing the Native Component]]
