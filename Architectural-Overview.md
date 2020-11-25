@@ -6,7 +6,7 @@ The CAFF store generally has the following architecture:
 
 - First and foremost, the data related to the application is stored in a database. The database is a MySQL instance. We chose it for its wide functionality and available support.
 - Then, the next layer is the server layer. The server is responsible for implementing the business logic of the application. It consists of two main components:
-  - It consists of a Spring server that exposes an HTTP REST API and communicates with the database using the jdbc driver.
+  - It consists of a Spring server that exposes an HTTP REST API and communicates with the database using the jdbc driver (see more in [[Server Side]]).
   - And it consists of a separated native component, that is responsible for parsing the CAFF files and communicates with the Spring component via GRPC. (see more in [[Native Component]])
 - The next layer is a reverse proxy and load balancer that is responsible for serving as an endpoint to the clients. Moreover, this layer enables the SSL encryption of the REST API.
 - Finally, there is an Android client application that provides an interface for the user to use the CAFF store.
