@@ -6,13 +6,13 @@ The functionality consists of CIFF parsing and conversion and CAFF parsing and c
 
 ### CIFF parsing
 
-The functionality of the is tested via different CIFF files that target the different features of the code.
+The functionality of the CIFF parsing is tested via different CIFF files that target the different features of the code.
 
 The tests are implemented in the [ciff_test.hpp](https://github.com/as3810t/COMPSEC-HW-GROTESQUE-GECKO/blob/73ff107ba6ff9f1af48ac638a988c810a8ae0d80/native/test/ciff_test.hpp#L13) file in the `check_ciff` function. The function takes a CIFF file route and parses it. If the parsing has been successful, it converts the ciff to BMP, then frees the memory.
 
 ### CAFF parsing
 
-The functionality of the is tested via different CIFF files that target the different features of the code.
+The functionality of the CAFF parsing is tested via different CIFF files that target the different features of the code.
 
 The tests are implemented in the [caff_test.hpp](https://github.com/as3810t/COMPSEC-HW-GROTESQUE-GECKO/blob/73ff107ba6ff9f1af48ac638a988c810a8ae0d80/native/test/caff_test.hpp#L12) file in the `check_caff` function. The function takes a CAFF file route and parses it. If the parsing has been successful, it converts the ciff to BMP, then frees the memory.
 
