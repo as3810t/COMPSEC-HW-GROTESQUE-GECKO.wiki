@@ -1,0 +1,1 @@
+This document describes the testing of the Server Endpoints
