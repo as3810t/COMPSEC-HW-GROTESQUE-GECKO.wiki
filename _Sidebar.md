@@ -23,6 +23,7 @@
 - [[Architectural Overview]]
   - [[Native Component]]
   - [[Server Side]]
+- [[Installation Instructions]]
 
 **[[Testing]]**
 

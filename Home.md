@@ -32,6 +32,7 @@ Welcome to the COMPSEC-HW-GROTESQUE-GECKO wiki, which contains the documentation
   - [[Architectural Overview]]
     - [[Native Component]]
     - [[Server Side]]
+  - [[Installation Instructions]]
 - [[Testing]]
   - [[Testing Tools]]
   - [[Testing Plan]]
