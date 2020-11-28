@@ -30,4 +30,4 @@
 - [[Testing Plan]]
 - [[Testing Documentation]]
   - [[Testing the Native Component]]
-  - [[Testing the Server Endpoitns]]
+  - [[Testing the Server Endpoints]]
