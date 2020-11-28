@@ -37,3 +37,4 @@ Welcome to the COMPSEC-HW-GROTESQUE-GECKO wiki, which contains the documentation
   - [[Testing Plan]]
   - [[Testing Documentation]]
     - [[Testing the Native Component]]
+    - [[Testing the Server Endpoints]]
