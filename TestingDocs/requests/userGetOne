@@ -1,0 +1,3 @@
+GET /user/id* HTTP/1.1
+Host: localhost:8080
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI1ZmMwM2RiMS0yNjk3LTQwY2ItOTNmYi03MmZlYzc3Y2FkZDQiLCJyb2xlcyI6WyJST0xFX0FETUlOIl0sImlhdCI6MTYwNjU2NTE3MCwiZXhwIjoxNjA2NTY4NzcwfQ.ZwTMJywFBwYp3VnHOLfzrv5-h6uvMNvT0VcVUmgcpWg
