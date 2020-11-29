@@ -27,7 +27,8 @@ The most sensitive data the client side application handles is the passwords dur
 ## GUI
 
 We designed a GUI that is easy to learn and intuitive. The following screenshots are showcasing some of the functions of the Android application, including the functionalities on the login screen and listing the CAFFs.
-
+<table border="0"><tr><td>
 [[ImplementationDocs/login.png]]
-
+</td><td>
 [[ImplementationDocs/cafflist.png]]
+</td></tr></table>
