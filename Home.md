@@ -32,6 +32,7 @@ Welcome to the COMPSEC-HW-GROTESQUE-GECKO wiki, which contains the documentation
   - [[Architectural Overview]]
     - [[Native Component]]
     - [[Server Side]]
+    - [[Client Side]]
   - [[Installation Instructions]]
 - [[Testing]]
   - [[Testing Tools]]
@@ -39,3 +40,4 @@ Welcome to the COMPSEC-HW-GROTESQUE-GECKO wiki, which contains the documentation
   - [[Testing Documentation]]
     - [[Testing the Native Component]]
     - [[Testing the Server Endpoints]]
+    - [[Testing the Android Application]]
