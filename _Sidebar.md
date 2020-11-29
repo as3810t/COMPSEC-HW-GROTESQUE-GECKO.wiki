@@ -23,6 +23,7 @@
 - [[Architectural Overview]]
   - [[Native Component]]
   - [[Server Side]]
+  - [[Client Side]]
 - [[Installation Instructions]]
 
 **[[Testing]]**
@@ -32,3 +33,4 @@
 - [[Testing Documentation]]
   - [[Testing the Native Component]]
   - [[Testing the Server Endpoints]]
+  - [[Testing the Android Application]]
