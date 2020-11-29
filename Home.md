@@ -41,3 +41,4 @@ Welcome to the COMPSEC-HW-GROTESQUE-GECKO wiki, which contains the documentation
     - [[Testing the Native Component]]
     - [[Testing the Server Endpoints]]
     - [[Testing the Android Application]]
+- [[Final Security Review]]
