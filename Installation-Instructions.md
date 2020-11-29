@@ -159,3 +159,16 @@ The file has placeholder values and volumes that are to be configured:
 - `traefik-config`: This volume should configure the traefik reverse proxy, and enable SSL encryption. More information on how to do this can be found on [traefik's site](https://hub.docker.com/_/traefik).
 - `caff-db-secure-store`: This volume should configure the certificates required for the MySQL instance. The MySQL instance can be configured in a different manner, we opted for this docker image for the sake of simplicity. To see more info, see the [image's site](https://hub.docker.com/r/cyprien/mysql-tls/).
 - `caff-store-db-certs`: This volume should contain the keystore and truststore required by the Java ecosystem, that encode the client side certificate of the server, and the certificate of the MySQL server. Moreover, `<KEYSTORE_PASSWORD>` and `<TRUSTSTORE_PASSWORD>` should contain the passwords of these files. The passwords should be considered sensitive data, and preferably stored in a sensitive data store (e.g. Docker secrets).
+
+To start the server, issue the following commands:
+
+```sh
+docker-compose build
+docker-compose up
+```
+
+Then, scaling the application is possible with, on demand:
+
+```sh
+docker-compose scale caff-store=n
+```
