@@ -17,3 +17,17 @@ The architecture of the Android application follows the [RainbowCake architectur
 > - **Data sources** provide the interactors with data from various origins - local database and file system, network locations, key-value stores, system APIs, resources, etc. It’s their responsibility to abstract away the underlying implementation from the domain layer, and to keep their stored data in a consistent state (i.e. not expose operations that can lead to inconsistency).
 
 ![](https://d33wubrfki0l68.cloudfront.net/5c87ced651e328f33727b33bbe9a871e482350a2/63186/images/arch_overview.png)
+
+## Security point of view
+
+The application is only a frontend for the server side application that stores the sensitive data. The server side application is only releasing sensitive data to the client, if the client successfully authenticates and authorizes itself, so if the data is present on the client side, the user of the client is entitled to that data.
+
+The most sensitive data the client side application handles is the passwords during login. To prevent the password falling into the wrong hands, the application does not store the passwords in the ViewStates to minimize the possibility of leaking it.
+
+## GUI
+
+We designed a GUI that is easy to learn and intuitive. The following screenshots are showcasing some of the functions of the Android application, including the functionalities on the login screen and listing the CAFFs.
+
+[[ImplementationDocs/login.png]]
+
+[[ImplementationDocs/cafflist.png]]
